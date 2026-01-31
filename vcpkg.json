@@ -1,0 +1,10 @@
+{
+    "name": "shadermore",
+    "version": "0.1.0",
+    "dependencies": [
+        {
+            "name": "tomlplusplus",
+            "version>=": "3.4.0#1"
+        }
+    ]
+}

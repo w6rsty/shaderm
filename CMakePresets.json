@@ -1,0 +1,35 @@
+{
+    "version": 3,
+
+    "configurePresets": [
+        {
+            "name": "base",
+            "hidden": true,
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/Build/${presetName}",
+
+            "cacheVariables": {
+                "CMAKE_TOOLCHAIN_FILE": "C:/dev/vcpkg/scripts/buildsystems/vcpkg.cmake",
+                "VCPKG_TARGET_TRIPLET": "x64-windows",
+                "VCPKG_FEATURE_FLAGS": "manifests",
+
+                "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+            }
+        },
+
+        {
+            "name": "shaderm-debug",
+            "inherits": "base",
+            "cacheVariables": {
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/Install/Debug"
+            }
+        }
+    ],
+
+    "buildPresets": [
+        {
+            "name": "default-debug",
+            "configuration": "Debug"
+        }
+    ]
+}

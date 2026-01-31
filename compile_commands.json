@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/dev/shaderm/Build/shaderm-debug",
+  "command": "C:\\Users\\w6rsty\\scoop\\apps\\llvm\\current\\bin\\clang++.exe -DSHADERM_PLATFORM_WINDOWS -ID:/dev/shaderm/Source/Core/Public -ID:/dev/shaderm/Source/Core/Private -ID:/dev/shaderm/Build/shaderm-debug/vcpkg_installed/x64-windows/include -O0 -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o Source\\Core\\CMakeFiles\\shaderm_core.dir\\Private\\FileSystem.cpp.obj -c D:\\dev\\shaderm\\Source\\Core\\Private\\FileSystem.cpp",
+  "file": "D:/dev/shaderm/Source/Core/Private/FileSystem.cpp",
+  "output": "D:/dev/shaderm/Build/shaderm-debug/Source/Core/CMakeFiles/shaderm_core.dir/Private/FileSystem.cpp.obj"
+},
+{
+  "directory": "D:/dev/shaderm/Build/shaderm-debug",
+  "command": "C:\\Users\\w6rsty\\scoop\\apps\\llvm\\current\\bin\\clang++.exe -DSHADERM_PLATFORM_WINDOWS -ID:/dev/shaderm/Source/Core/Public -ID:/dev/shaderm/Source/Core/Private -ID:/dev/shaderm/Build/shaderm-debug/vcpkg_installed/x64-windows/include -O0 -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o Source\\Core\\CMakeFiles\\shaderm_core.dir\\Private\\Serde.cpp.obj -c D:\\dev\\shaderm\\Source\\Core\\Private\\Serde.cpp",
+  "file": "D:/dev/shaderm/Source/Core/Private/Serde.cpp",
+  "output": "D:/dev/shaderm/Build/shaderm-debug/Source/Core/CMakeFiles/shaderm_core.dir/Private/Serde.cpp.obj"
+},
+{
+  "directory": "D:/dev/shaderm/Build/shaderm-debug",
+  "command": "C:\\Users\\w6rsty\\scoop\\apps\\llvm\\current\\bin\\clang++.exe -DSHADERM_PLATFORM_WINDOWS -ID:/dev/shaderm/Source/CLI/Source -ID:/dev/shaderm/Source/Core/Public -O0 -std=gnu++20 -D_DEBUG -D_DLL -D_MT -Xclang --dependent-lib=msvcrtd -g -Xclang -gcodeview -o Source\\CLI\\CMakeFiles\\shaderm.dir\\Source\\Entry.cpp.obj -c D:\\dev\\shaderm\\Source\\CLI\\Source\\Entry.cpp",
+  "file": "D:/dev/shaderm/Source/CLI/Source/Entry.cpp",
+  "output": "D:/dev/shaderm/Build/shaderm-debug/Source/CLI/CMakeFiles/shaderm.dir/Source/Entry.cpp.obj"
+}
+]

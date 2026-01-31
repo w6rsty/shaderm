@@ -1,0 +1,7 @@
+.vs/
+.vscode/
+.cache/
+.DS_Store
+
+Build/
+Install/
